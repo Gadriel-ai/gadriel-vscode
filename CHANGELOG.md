@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.9.0
+- Bump bundled gadriel npx pin to 1.9.0: mcp skills-store double-open
+  lock race fixed, cbom --spec 1.6 schema-validation crash fixed, a
+  crypto-finding location-dedup bug that hid the pqc-readiness
+  framework's PQC-02 control from compliance reports fixed, plus a
+  10-repo real-world SAST false-positive audit (weak-hash,
+  prototype-pollution, Gson, Gin, Axios).
+
 ## 1.7.0
 - Bump bundled gadriel npx pin to 1.7.0 (ADR-241 rev 6/7: real
   JKS/PKCS#12 parsing, Maven/Gradle, CI/CD signing, declared-inventory
