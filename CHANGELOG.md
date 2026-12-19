@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.10.0
+- Bump bundled gadriel npx pin to 1.10.0: post-quantum readiness (a
+  cryptographic inventory with NIST IR 8547 levels and four policy profiles,
+  a CSV register, an offline container-image scan and a CI gate), the
+  `crypto-diff` gate for weakened TLS settings, stable finding fingerprints
+  with `validate --fingerprints`, `fix --apply`, JSON output on every
+  result-printing command, and fixes from the all-parameters CLI sweep
+  (`--scan-iac` no longer hangs on Terraform).
+
 ## 1.9.0
 - Bump bundled gadriel npx pin to 1.9.0: mcp skills-store double-open
   lock race fixed, cbom --spec 1.6 schema-validation crash fixed, a
